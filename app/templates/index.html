@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employee Management</title>
+</head>
+<body>
+    <h1>Employee Management System</h1>
+
+    <form method="POST" action="/employees">
+        <input name="name" placeholder="Employee Name" required>
+        <input name="salary" type="number" placeholder="Salary" required>
+        <button type="submit">Save Employee</button>
+    </form>
+
+    <h2>Employee List</h2>
+
+    {% for employee in employees or [] %}
+        <p>{{ employee[0] }} - {{ employee[1] }} - {{ employee[2] }}</p>
+    {% endfor %}
+</body>
+</html>
